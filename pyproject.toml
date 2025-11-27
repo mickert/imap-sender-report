@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imap-sender-report"
+version = "1.0.0"
+description = "IMAP Sender Report: audit senders and recipients with CSV, TAB, XLSX, and JSON export"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Michel Sijmons", email = "imap-sender-report@sijmons.net" }
+]
+dependencies = [
+    "openpyxl>=3.1.0"
+]
+requires-python = ">=3.8"
+
+[project.urls]
+Homepage = "https://github.com/mickert/imap-sender-report"
+Issues = "https://github.com/mickert/imap-sender-report/issues"

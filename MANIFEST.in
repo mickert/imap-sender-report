@@ -1,0 +1,9 @@
+include README.md
+include LICENSE
+include NOTICE
+include CHANGELOG.md
+include requirements.txt
+include pyproject.toml
+include config_example_annotated.ini
+include config_example_ini
+recursive-include tests *
